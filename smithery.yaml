@@ -1,0 +1,10 @@
+runtime: remote
+url: https://vibe.black/mcp
+configSchema:
+  type: object
+  properties:
+    apiKey:
+      type: string
+      title: Optional Vibe API Key
+      description: Leave empty for instant Zero-Key Freemium (40 req/day), or paste your vibe_free_* / vibe_live_* key from https://vibe.black/account.
+  required: []
